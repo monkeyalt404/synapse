@@ -5,6 +5,7 @@ while True:
     print("=== Synapse ===")
     print("1. Buscar una idea")
     print("2. Agregar una idea")
+    print("3. Conectar dos ideas")
     print("0. Salir")
 
     opcion = input("Elige una opción: ")
